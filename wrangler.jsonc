@@ -27,7 +27,7 @@
 		{
 			"binding": "DB",
 			"database_name": "firmcv-db",
-			"database_id": "00000000-0000-0000-0000-000000000000",
+			"database_id": "03825ca7-349a-4d09-ba1e-331f42923438",
 			"migrations_dir": "migrations"
 		}
 	]
