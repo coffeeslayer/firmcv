@@ -1,0 +1,34 @@
+/**
+ * Wrangler configuration for FirmCV on Cloudflare Workers.
+ * Provision D1 before first production deploy (see README.md).
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "firmcv",
+	"compatibility_date": "2026-12-06",
+	"main": "./workers/app.ts",
+	"vars": {
+		"APP_NAME": "FirmCV",
+		"APP_URL": "https://firmcv.com",
+		"SUPPORT_EMAIL": "support@firmcv.com",
+		"EMAIL_FROM": "FirmCV <login@firmcv.com>",
+		"STRIPE_PAYMENT_LINK_PASS_30_URL": "",
+		"STRIPE_PAYMENT_LINK_PASS_365_URL": "",
+		"CF_WEB_ANALYTICS_TOKEN": ""
+	},
+	"observability": {
+		"enabled": true,
+		"traces": {
+			"enabled": true
+		}
+	},
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "firmcv-db",
+			"database_id": "00000000-0000-0000-0000-000000000000",
+			"migrations_dir": "migrations"
+		}
+	]
+}
